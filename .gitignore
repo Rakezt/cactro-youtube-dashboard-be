@@ -1,2 +1,4 @@
 .env
-/credential.json
+credential.json
+credentials.json
+.env
